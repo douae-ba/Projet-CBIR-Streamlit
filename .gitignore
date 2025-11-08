@@ -1,0 +1,12 @@
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+
+# Fichiers JSON (ce sont des fichiers générés, pas du code source)
+*.json
+
+# Le dataset (BEAUCOUP TROP GROS)
+dataset/
+
+# Fichiers de configuration VS Code
+.vscode/
